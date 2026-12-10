@@ -1,1 +1,4 @@
 # Tilley-MART120
+
+<h3>Final Project</h3>
+My final project was a website that functions as a Game Design Document. I created a GDD for a game I've called Biosphere, in which you play as a taxonomist in a fantasy world, drafting the first Tree of Life. On the website, I have a home page that features a brief description of the game and a table of contents that links to subsequent pages for each section of the GDD. I used my own art for the images, including my designs of the logo, the title, a scientifically accurate map, and even our main character sprites! I had to learn how to use tables for this final project, as well as how to crop, rotate, align, and resize images through HTML. I tried to keep the whole website aesthetically cohesive and pleasing, as well as easy to navigate, maintaining a colour scheme and easy-to-use navigation tools like the next and back pages that travel through all the topics of my GDD.
